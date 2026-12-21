@@ -1,0 +1,102 @@
+<!-- Pendiente: enlazar hoja global en ../css/ y copiar header/footer definitivos -->
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sobre nosotros | Proofly</title>
+</head>
+<body>
+  <header class="site-header">
+    <nav class="site-navigation" aria-label="Navegación principal">
+      <a class="site-navigation__brand" href="../index.html">Proofly</a>
+      <ul class="site-navigation__links">
+        <li><a href="../index.html">Inicio</a></li>
+        <li><a href="#historia">Historia</a></li>
+        <li><a href="#mision">Misión</a></li>
+        <li><a href="#vision">Visión</a></li>
+        <li><a href="#objetivos">Objetivos</a></li>
+        <li><a href="#estructura-organizativa">Equipo</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="about-page">
+    <section class="about-introduction" aria-labelledby="about-title">
+      <h1 id="about-title">Sobre Proofly</h1>
+      <p class="about-introduction__slogan">Tu autoría, sellada con criptografía y verificable en segundos.</p>
+    </section>
+
+    <section class="about-section" id="historia" aria-labelledby="history-title">
+      <article class="about-card about-card--history">
+        <h2 id="history-title">Historia del proyecto</h2>
+        <p>Proofly nació en 2026 a partir de una investigación realizada en la asignatura de Fundamentos de Ingeniería Informática en la Universidad Francisco de Vitoria. Tras analizar en equipo (Grupo B2-4) el funcionamiento y la evolución de las tecnologías de registro distribuido más allá de las criptomonedas, cuatro integrantes decidimos convertir ese estudio en una solución práctica para un problema cotidiano: diseñadores, programadores, músicos, fotógrafos y pequeñas empresas comparten archivos digitales cada día sin una forma rápida, económica y privada de acreditar que existían en una fecha concreta.</p>
+        <p>La idea parte directamente del origen histórico de blockchain: en 1991, Stuart Haber y W. Scott Stornetta diseñaron marcas de tiempo digitales mediante funciones hash, y en 1993, junto a Dave Bayer, incorporaron los árboles de Merkle para agrupar múltiples documentos de forma eficiente. Frente a las bases de datos tradicionales —centralizadas, editables y con un punto único de fallo que obliga a confiar ciegamente en un administrador—, Proofly aprovecha el enfoque append-only (solo añadir y leer) de blockchain para ofrecer un testigo digital verificable. Además, la plataforma calcula la huella criptográfica del archivo en el propio navegador para que el documento original no tenga que subirse a servidores de terceros.</p>
+      </article>
+    </section>
+
+    <section class="about-section about-section--pillars" aria-label="Misión y visión">
+      <article class="about-card about-card--mission" id="mision">
+        <h2>Misión</h2>
+        <p>Acercar el sellado de tiempo basado en blockchain a creadores, profesionales y pymes para que puedan generar pruebas técnicas verificables de integridad y anterioridad digital de forma sencilla, privada y accesible, sin requerir conocimientos técnicos.</p>
+      </article>
+      <article class="about-card about-card--vision" id="vision">
+        <h2>Visión</h2>
+        <p>Consolidarnos como una herramienta de referencia en Europa y el ámbito hispanohablante para el registro ágil de autoría e integridad documental, alineada con el cambio que vive el sector hacia soluciones útiles, sostenibles y adaptadas a la regulación europea tras la entrada en vigor de MiCA a finales de 2024.</p>
+      </article>
+    </section>
+
+    <section class="about-section" id="objetivos" aria-labelledby="objectives-title">
+      <h2 id="objectives-title">Objetivos de la startup</h2>
+      <article class="about-card about-card--objective">
+        <h3>Simplicidad frente a la barrera tecnológica</h3>
+        <p>Reducir el sellado a tres pasos claros (seleccionar archivo, generar huella local y descargar certificado) para facilitar la adopción más allá del perfil técnico y superar la brecha de conocimiento y edad que frena el uso de blockchain.</p>
+      </article>
+      <article class="about-card about-card--objective">
+        <h3>Privacidad desde el diseño</h3>
+        <p>Calcular únicamente el resumen criptográfico SHA-256 (huella de 256 bits) en el dispositivo del usuario, de modo que el contenido original no se almacena en la cadena y se equilibra la transparencia del registro con la protección de datos contemplada en el RGPD y las directrices 02/2025 del Comité Europeo de Protección de Datos (EDPB).</p>
+      </article>
+      <article class="about-card about-card--objective">
+        <h3>Autoría y verificación ligeras</h3>
+        <p>Integrar firmas digitales mediante criptografía asimétrica (clave pública y privada) y árboles de Merkle, permitiendo comprobar con una prueba de Merkle que un archivo concreto pertenece a un lote sellado sin tener que descargar todo el registro.</p>
+      </article>
+      <article class="about-card about-card--objective">
+        <h3>Eficiencia y sostenibilidad</h3>
+        <p>Evitar redes intensivas en energía basadas en Proof of Work (PoW) y apoyarse en redes Proof of Stake (PoS) —como Ethereum tras la transición que redujo su gasto eléctrico en más del 99 %— combinadas con soluciones de Capa 2 (Rollups) que comprimen múltiples registros en un solo lote.</p>
+      </article>
+    </section>
+
+    <section class="about-section" id="estructura-organizativa" aria-labelledby="team-title">
+      <h2 id="team-title">Estructura organizativa</h2>
+      <p>De los autores del estudio inicial, cuatro integrantes conforman el equipo fundador de Proofly, repartiendo los siete roles clave de una startup tecnológica en fase temprana:</p>
+      <article class="about-card about-card--team-member">
+        <h3>Dirección Ejecutiva y Financiera (CEO + CFO)</h3>
+        <p>Define la estrategia global, el modelo de negocio, los precios, el análisis de costes/riesgos y la relación con socios del ecosistema.</p>
+        <p class="about-card__member-name">Nicolás Prudencio Salvador</p>
+      </article>
+      <article class="about-card about-card--team-member">
+        <h3>Dirección Técnica y de Operaciones (CTO + COO)</h3>
+        <p>Supervisa la arquitectura web, el repositorio, el flujo interno de trabajo y el despliegue del proyecto.</p>
+        <p class="about-card__member-name">Aitor Solís Martínez</p>
+      </article>
+      <article class="about-card about-card--team-member">
+        <h3>Dirección de Producto y Diseño (CPO + UX/UI Lead)</h3>
+        <p>Define la propuesta funcional, el mapa de navegación, la experiencia de usuario y la identidad visual.</p>
+        <p class="about-card__member-name">Mario Rico Bermejo</p>
+      </article>
+      <article class="about-card about-card--team-member">
+        <h3>Dirección de Marketing y Comunicación (CMO)</h3>
+        <p>Dirige la marca, los contenidos de la portada, el blog divulgativo y la captación de usuarios.</p>
+        <p class="about-card__member-name">Zhuo Zhuo Weng</p>
+      </article>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <nav class="footer-navigation" aria-label="Navegación del pie de página">
+      <a href="../index.html">Volver a Proofly</a>
+      <a href="#about-title">Volver al inicio de la página</a>
+    </nav>
+  </footer>
+</body>
+</html>
