@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Perfil CPO &amp; UX/UI | Proofly</title>
+  <link rel="stylesheet" href="../css/styles.css" />
+  <style>
+    .perfil-hero {
+      display: flex;
+      align-items: center;
+      gap: 2rem;
+      flex-wrap: wrap;
+      margin-bottom: 2rem;
+    }
+    .perfil-foto {
+      width: 180px;
+      height: 180px;
+      object-fit: cover;
+      border-radius: 50%;
+      border: 4px solid var(--accent);
+      box-shadow: var(--shadow);
+    }
+    .perfil-info {
+      flex: 1;
+      min-width: 260px;
+    }
+    .perfil-links {
+      display: flex;
+      gap: 0.75rem;
+      flex-wrap: wrap;
+      margin-top: 1rem;
+    }
+    .cv-lista {
+      padding-left: 1.25rem;
+      margin-top: 0.5rem;
+    }
+    .cv-lista li {
+      margin-bottom: 0.45rem;
+    }
+  </style>
+</head>
+<body>
+  <header class="navbar">
+    <div class="nav-container">
+      <a href="../index.html" class="brand">Proofly</a>
+      <nav>
+        <ul class="nav-links">
+          <li><a href="../index.html">Inicio</a></li>
+          <li><a href="producto.html">Producto</a></li>
+          <li><a href="startup.html">Startup</a></li>
+          <li><a href="equipo.html" class="active">Equipo</a></li>
+          <li><a href="blog.html">Noticias</a></li>
+          <li><a href="socios.html">Socios</a></li>
+          <li><a href="contacto.html">Contacto</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <p style="margin-bottom: 1.5rem;"><a href="equipo.html">← Volver al equipo</a></p>
+
+    <section class="perfil-hero card">
+      <!-- Asegúrate de que el nombre coincide exactamente con tu archivo en images/ -->
+      <img src="../images/foto-p3.jpg" alt="Foto de Mario Rico Bermejo" class="perfil-foto" />
+      <div class="perfil-info">
+        <span class="badge">CPO + UX/UI Lead</span>
+        <h1>Mario Rico Bermejo</h1>
+        <p class="lead" style="margin-bottom: 0.75rem;">
+          Estudiante de Ingeniería Informática en la UFV y responsable de Producto y Diseño de Experiencia de Usuario en Proofly.
+        </p>
+        <div class="perfil-links">
+          <a href="https://github.com/MarioRicoBermejo" target="_blank" rel="noopener" class="btn">GitHub</a>
+          <a href="mailto:mari.ricobermejo07@gmail.com" class="btn btn-outline">Email</a>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Sobre mí y mi rol en Proofly</h2>
+      <div class="card">
+        <p>
+          Como <strong>Chief Product Officer (CPO)</strong> y <strong>UX/UI Lead</strong> en Proofly, me encargo de definir qué necesita el usuario, estructurar la navegación de la aplicación y diseñar la identidad visual para que el sellado de propiedad intelectual en blockchain resulte claro, rápido y fácil de usar para cualquier creador.
+        </p>
+      </div>
+    </section>
+
+    <section>
+      <h2>Currículum resumido</h2>
+      <div class="grid">
+        <div class="card">
+          <h3>Formación</h3>
+          <ul class="cv-lista">
+            <li><strong>Grado en Ingeniería Informática</strong> — Universidad Francisco de Vitoria (UFV), en curso.</li>
+            <li><strong>Bachillerato Ciencias-Tecnológico</strong> — IES Antares.</li>
+          </ul>
+        </div>
+
+        <div class="card">
+          <h3>Habilidades técnicas</h3>
+          <ul class="cv-lista">
+            <li>Desarrollo web con HTML5 y CSS3 (diseño responsive).</li>
+            <li>Control de versiones colaborativo con Git y GitHub.</li>
+            <li>Arquitectura de información, sitemaps y diseño de interfaces (UX/UI).</li>
+            <li>Fundamentos de criptografía, funciones hash y blockchain.</li>
+          </ul>
+        </div>
+
+        <div class="card">
+          <h3>Aportación en el proyecto</h3>
+          <ul class="cv-lista">
+            <li>Diseño del mapa de navegación (sitemap) de Proofly.</li>
+            <li>Creación del sistema visual y hoja de estilos global (<code>styles.css</code>).</li>
+            <li>Desarrollo de la página de Producto y documentación de diseño en el <code>README.md</code>.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-container">
+      <span>© 2026 Proofly. Proyecto académico UFV.</span>
+      <span><a href="legal-faq.html">FAQ y Aviso Legal</a> · <a href="contacto.html">Contacto</a></span>
+    </div>
+  </footer>
+</body>
+</html>
