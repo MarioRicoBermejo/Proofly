@@ -17,7 +17,7 @@ Proofly es el proyecto de startup que hemos hecho para la asignatura de Fundamen
 flowchart TD
     Home["index.html (Landing Page)"]
     Home --> Prod["public/producto.html (Producto / Solución)"]
-    Home --> Startup["public/startup.html (Sobre SelloChain)"]
+    Home --> Startup["public/startup.html (Sobre Proofly)"]
     Home --> Equipo["public/equipo.html (Equipo / Organigrama)"]
     Home --> Blog["public/blog.html (Noticias / Blog)"]
     Home --> Socios["public/socios.html (Socios y Ecosistema)"]
@@ -31,7 +31,7 @@ flowchart TD
 
 ## Diseño del producto
 
-**SelloChain** nace a partir del análisis realizado en la Práctica 1 sobre tecnología blockchain, funciones hash y marcas de tiempo (timestamps). Mientras que la mayoría de aplicaciones de blockchain suelen percibirse como complejas o vinculadas únicamente a criptomonedas, SelloChain aplica estos mismos fundamentos técnicos a un problema cotidiano y fácil de entender: **demostrar la autoría y la anterioridad de un archivo digital**.
+**Proofly** nace a partir del análisis realizado en la Práctica 1 sobre tecnología blockchain, funciones hash y marcas de tiempo (timestamps). Mientras que la mayoría de aplicaciones de blockchain suelen percibirse como complejas o vinculadas únicamente a criptomonedas, Proofly aplica estos mismos fundamentos técnicos a un problema cotidiano y fácil de entender: **demostrar la autoría y la anterioridad de un archivo digital**.
 
 - **Problema que resuelve:** El plagio en entornos digitales y la lentitud o el coste económico de registrar obras, borradores o documentos confidenciales mediante vías tradicionales.
 - **Necesidades de los usuarios:** Creadores (diseñadores, fotógrafos, músicos, programadores) y pequeñas empresas necesitan un método rápido, económico y privado para acreditar que poseían una obra en una fecha y hora concretas.
