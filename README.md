@@ -1,3 +1,18 @@
+# Proofly
+
+Tu autoría, sellada con criptografía y verificable en segundos.
+
+Proofly es el proyecto de startup que hemos hecho para la asignatura de Fundamentos de Ingeniería Informática en la Universidad Francisco de Vitoria (Grupo B2-4). La idea sale de nuestra Práctica 1 sobre blockchain: queríamos convertir lo que investigamos en una herramienta sencilla y útil para el día a día.
+
+- **Web pública (GitHub Pages):** [Pendiente de poner el enlace]
+- **Repositorio:** [Pendiente de poner el enlace]
+
+## De qué va la web
+
+[Pendiente - Zhuo Zhuo: explicar en un párrafo qué es Proofly y qué aporta.]
+
+## Mapa de navegación (Sitemap)
+
 # Sitemap
 flowchart TD
     Home["index.html (Landing Page)"]
@@ -14,26 +29,14 @@ flowchart TD
     Equipo --> P3["public/perfil-p3.html (CPO + UX/UI - Tú)"]
     Equipo --> P4["public/perfil-p4.html (CMO)"]
 
-# Proofly
-
-Tu autoría, sellada con criptografía y verificable en segundos.
-
-Proofly es el proyecto de startup que hemos hecho para la asignatura de Fundamentos de Ingeniería Informática en la Universidad Francisco de Vitoria (Grupo B2-4). La idea sale de nuestra Práctica 1 sobre blockchain: queríamos convertir lo que investigamos en una herramienta sencilla y útil para el día a día.
-
-- **Web pública (GitHub Pages):** [Pendiente de poner el enlace]
-- **Repositorio:** [Pendiente de poner el enlace]
-
-## De qué va la web
-
-[Pendiente - Zhuo Zhuo: explicar en un párrafo qué es Proofly y qué aporta.]
-
-## Mapa de navegación (Sitemap)
-
-[Pendiente - Mario: poner el esquema o la imagen con las páginas de la web.]
-
 ## Diseño del producto
 
-[Pendiente - Mario: contar qué problema resuelve, cómo funciona paso a paso, las funciones principales y ejemplos de uso.]
+**SelloChain** nace a partir del análisis realizado en la Práctica 1 sobre tecnología blockchain, funciones hash y marcas de tiempo (timestamps). Mientras que la mayoría de aplicaciones de blockchain suelen percibirse como complejas o vinculadas únicamente a criptomonedas, SelloChain aplica estos mismos fundamentos técnicos a un problema cotidiano y fácil de entender: **demostrar la autoría y la anterioridad de un archivo digital**.
+
+- **Problema que resuelve:** El plagio en entornos digitales y la lentitud o el coste económico de registrar obras, borradores o documentos confidenciales mediante vías tradicionales.
+- **Necesidades de los usuarios:** Creadores (diseñadores, fotógrafos, músicos, programadores) y pequeñas empresas necesitan un método rápido, económico y privado para acreditar que poseían una obra en una fecha y hora concretas.
+- **Propuesta de valor:** El usuario no sube el archivo completo a ningún servidor; se calcula su huella criptográfica (hash SHA-256) y únicamente esa cadena alfanumérica se registra con marca de tiempo en blockchain. De este modo se garantiza la confidencialidad y la verificabilidad.
+- **Modelo de negocio:** Modelo **Freemium** con un plan gratuito de entrada (limitado en registros mensuales), un plan Profesional de suscripción mensual para creadores activos y un plan Equipos orientado a agencias y estudios.
 
 ### Modelo de negocio y planes
 
