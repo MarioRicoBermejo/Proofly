@@ -14,7 +14,7 @@ Proofly es el proyecto de startup que hemos hecho para la asignatura de Fundamen
 ## Mapa de navegación (Sitemap)
 
 # Sitemap
-flowchart TD
+```flowchart TD
     Home["index.html (Landing Page)"]
     Home --> Prod["public/producto.html (Producto / Solución)"]
     Home --> Startup["public/startup.html (Sobre Proofly)"]
@@ -28,7 +28,7 @@ flowchart TD
     Equipo --> P2["public/perfil-p2.html (CTO + COO)"]
     Equipo --> P3["public/perfil-p3.html (CPO + UX/UI - Tú)"]
     Equipo --> P4["public/perfil-p4.html (CMO)"]
-
+```
 ## Diseño del producto
 
 **Proofly** nace a partir del análisis realizado en la Práctica 1 sobre tecnología blockchain, funciones hash y marcas de tiempo (timestamps). Mientras que la mayoría de aplicaciones de blockchain suelen percibirse como complejas o vinculadas únicamente a criptomonedas, Proofly aplica estos mismos fundamentos técnicos a un problema cotidiano y fácil de entender: **demostrar la autoría y la anterioridad de un archivo digital**.
