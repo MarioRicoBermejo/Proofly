@@ -14,7 +14,8 @@ Proofly es el proyecto de startup que hemos hecho para la asignatura de Fundamen
 ## Mapa de navegación (Sitemap)
 
 # Sitemap
-```flowchart TD
+```mermaid
+flowchart TD
     Home["index.html (Landing Page)"]
     Home --> Prod["public/producto.html (Producto / Solución)"]
     Home --> Startup["public/startup.html (Sobre Proofly)"]
