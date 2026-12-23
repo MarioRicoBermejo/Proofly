@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Perfil CEO &amp; CFO | Proofly</title>
+  <link rel="stylesheet" href="../css/styles.css" />
+  <style>
+    .perfil-hero {
+      display: flex;
+      align-items: center;
+      gap: 2rem;
+      flex-wrap: wrap;
+      margin-bottom: 2rem;
+    }
+    .perfil-foto {
+      width: 180px;
+      height: 180px;
+      object-fit: cover;
+      border-radius: 50%;
+      border: 4px solid var(--accent);
+      box-shadow: var(--shadow);
+    }
+    .perfil-info {
+      flex: 1;
+      min-width: 260px;
+    }
+    .perfil-links {
+      display: flex;
+      gap: 0.75rem;
+      flex-wrap: wrap;
+      margin-top: 1rem;
+    }
+    .cv-lista {
+      padding-left: 1.25rem;
+      margin-top: 0.5rem;
+    }
+    .cv-lista li {
+      margin-bottom: 0.45rem;
+    }
+  </style>
+</head>
+<body>
+  <header class="navbar">
+    <div class="nav-container">
+      <a href="../index.html" class="brand">Proofly</a>
+      <nav>
+        <ul class="nav-links">
+          <li><a href="../index.html">Inicio</a></li>
+          <li><a href="producto.html">Producto</a></li>
+          <li><a href="sobre-nosotros.html">Sobre Proofly</a></li>
+          <li><a href="equipo.html" class="active">Equipo</a></li>
+          <li><a href="blog.html">Noticias</a></li>
+          <li><a href="socios.html">Socios</a></li>
+          <li><a href="contacto.html">Contacto</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <p style="margin-bottom: 1.5rem;"><a href="equipo.html">← Volver al equipo</a></p>
+
+    <section class="perfil-hero card">
+      <img src="../images/foto-p1.jpg" alt="Foto de Nicolás Prudencio Salvador" class="perfil-foto" />
+      <div class="perfil-info">
+        <span class="badge">CEO + CFO</span>
+        <h1>Nicolás Prudencio Salvador</h1>
+        <p class="lead" style="margin-bottom: 0.75rem;">
+          Estudiante de 1.º del Grado en Ingeniería Informática en la Universidad Francisco de Vitoria y responsable de Dirección Ejecutiva y Financiera en Proofly.
+        </p>
+        <div class="perfil-links">
+          <a href="https://github.com/nicolas-prudencio-salvador" target="_blank" rel="noopener noreferrer" class="btn">GitHub</a>
+          <a href="mailto:9607590@alumnos.ufv.es" class="btn btn-outline">Correo académico</a>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Sobre mí y mi rol en Proofly</h2>
+      <div class="card">
+        <p>
+          Como <strong>CEO</strong> (Dirección Ejecutiva) y <strong>CFO</strong> (Dirección Financiera) en Proofly, coordino la visión general del proyecto, defino el modelo de negocio <em>Freemium</em>, realizo el análisis de costes y riesgos y selecciono el ecosistema de socios tecnológicos.
+        </p>
+      </div>
+    </section>
+
+    <section>
+      <h2>Currículum resumido</h2>
+      <div class="grid">
+        <div class="card">
+          <h3>Formación y perfil</h3>
+          <ul class="cv-lista">
+            <li><strong>Grado en Ingeniería Informática</strong> — Universidad Francisco de Vitoria (2026 - actualidad).</li>
+            <li><strong>Bachillerato y PAU</strong> — completados en el IES Matemático Puig Adam.</li>
+            <li><strong>Idiomas:</strong> español (nativo) e inglés (B2, preparando C1).</li>
+            <li><strong>Intereses:</strong> fútbol, tecnología y videojuegos.</li>
+          </ul>
+        </div>
+
+        <div class="card">
+          <h3>Habilidades</h3>
+          <ul class="cv-lista">
+            <li><strong>Web y herramientas:</strong> HTML5, Visual Studio Code y GitHub Copilot.</li>
+            <li><strong>Control de versiones:</strong> Git y GitHub.</li>
+            <li><strong>Programación:</strong> C.</li>
+            <li><strong>Transversales:</strong> organización de equipo, redacción de documentación, análisis de negocio y costes.</li>
+          </ul>
+        </div>
+
+        <div class="card">
+          <h3>Aportación y proyectos</h3>
+          <ul class="cv-lista">
+            <li><strong>Proofly (Práctica 2, 2026):</strong> cofundador (CEO + CFO) en Fundamentos de Ingeniería Informática.</li>
+            <li>Estructura inicial del <code>README.md</code>, páginas de Sobre nosotros y Socios, y modelo de negocio.</li>
+            <li><strong>Estudio sobre blockchain (Práctica 1, Grupo B2-4, 2026):</strong> análisis de hash SHA-256, árboles de Merkle, Proof of Stake y normativa europea.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-container">
+      <span>© 2026 Proofly. Proyecto académico UFV.</span>
+      <span><a href="legal-faq.html">FAQ y Aviso Legal</a> · <a href="contacto.html">Contacto</a></span>
+    </div>
+  </footer>
+</body>
+</html>
