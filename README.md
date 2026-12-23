@@ -1,3 +1,19 @@
+# Sitemap
+flowchart TD
+    Home["index.html (Landing Page)"]
+    Home --> Prod["public/producto.html (Producto / Solución)"]
+    Home --> Startup["public/startup.html (Sobre SelloChain)"]
+    Home --> Equipo["public/equipo.html (Equipo / Organigrama)"]
+    Home --> Blog["public/blog.html (Noticias / Blog)"]
+    Home --> Socios["public/socios.html (Socios y Ecosistema)"]
+    Home --> Contacto["public/contacto.html (Contacto / Demo)"]
+    Home --> Legal["public/legal-faq.html (Legal y FAQ)"]
+
+    Equipo --> P1["public/perfil-p1.html (CEO + CFO)"]
+    Equipo --> P2["public/perfil-p2.html (CTO + COO)"]
+    Equipo --> P3["public/perfil-p3.html (CPO + UX/UI - Tú)"]
+    Equipo --> P4["public/perfil-p4.html (CMO)"]
+
 # Proofly
 
 Tu autoría, sellada con criptografía y verificable en segundos.
