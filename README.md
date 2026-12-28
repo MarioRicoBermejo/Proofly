@@ -9,7 +9,7 @@ Proofly es el proyecto de startup que hemos hecho para la asignatura de Fundamen
 
 ## De qué va la web
 
-[Pendiente - Zhuo Zhuo: explicar en un párrafo qué es Proofly y qué aporta.]
+[Proofly es una plataforma web que permite a los usuarios registrar sus creaciones digitales mediante tecnología blockchain de forma sencilla, rápida y segura. Su objetivo es facilitar que cualquier persona pueda demostrar que disponía de un archivo en una fecha y hora determinadas, sin necesidad de compartir su contenido. Para ello, se genera una huella digital única del archivo que queda registrada en blockchain. De esta manera, ofrecemos a estudiantes, diseñadores, programadores, músicos y empresas una herramienta accesible para proteger sus creaciones frente al plagio y las posibles disputas de autoría.]
 
 ## Mapa de navegación (Sitemap)
 
