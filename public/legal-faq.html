@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>FAQ y Aviso Legal | Proofly</title>
+    <link rel="stylesheet" href="../css/styles.css">
+    <style>
+        .legal-enlaces { display: flex; flex-wrap: wrap; gap: 1rem; margin-bottom: 2rem; }
+        .legal-seccion { margin-top: 2rem; scroll-margin-top: 120px; }
+        .legal-seccion .card { margin-bottom: 1rem; }
+        .legal-seccion .card p + p { margin-top: 0.75rem; }
+        .legal-lista { padding-left: 1.4rem; margin-top: 0.75rem; }
+        .legal-lista li { margin-bottom: 0.5rem; }
+        .faq-item { padding: 1rem 1.25rem; margin-bottom: 0.75rem; }
+        .faq-item summary { cursor: pointer; font-weight: 600; color: var(--primary); }
+        .faq-item summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; }
+        .faq-item p { margin-top: 0.75rem; }
+    </style>
+</head>
+<body>
+<header class="navbar">
+    <div class="nav-container">
+        <a href="../index.html" class="brand">Proofly</a>
+        <nav>
+            <ul class="nav-links">
+                <li><a href="../index.html">Inicio</a></li>
+                <li><a href="producto.html">Producto</a></li>
+                <li><a href="sobre-nosotros.html">Sobre Proofly</a></li>
+                <li><a href="equipo.html">Equipo</a></li>
+                <li><a href="blog.html">Noticias</a></li>
+                <li><a href="socios.html">Socios</a></li>
+                <li><a href="contacto.html">Contacto</a></li>
+            </ul>
+        </nav>
+    </div>
+</header>
+<main>
+    <section aria-labelledby="legal-titulo">
+        <h1 id="legal-titulo">FAQ y Aviso Legal</h1>
+        <p class="lead">Resolvemos tus dudas sobre el servicio y explicamos cómo funciona esta demostración académica.</p>
+        <nav class="legal-enlaces" aria-label="Apartados de esta página">
+            <a href="#faq">Preguntas frecuentes</a>
+            <a href="#condiciones">Condiciones de uso</a>
+            <a href="#privacidad">Privacidad</a>
+            <a href="#aviso-legal">Aviso legal</a>
+        </nav>
+    </section>
+
+    <section class="legal-seccion" id="faq" aria-labelledby="faq-titulo">
+        <h2 id="faq-titulo">Preguntas frecuentes</h2>
+        <details class="faq-item card">
+            <summary>¿Qué es Proofly?</summary>
+            <p>Es una propuesta de plataforma para registrar una huella digital de un archivo con una marca de tiempo verificable. Está pensada para creadores y empresas que quieran dejar constancia de que un contenido existía en una fecha determinada.</p>
+        </details>
+        <details class="faq-item card">
+            <summary>¿Qué es un hash SHA-256?</summary>
+            <p>Es un resumen de 256 bits calculado a partir del contenido de un archivo. Si modificamos el archivo, su huella normalmente cambia por completo. Por eso se puede comprobar si el contenido coincide con el original sin compartirlo.</p>
+        </details>
+        <details class="faq-item card">
+            <summary>¿Tengo que subir mi archivo completo a blockchain?</summary>
+            <p>No. El diseño de Proofly propone calcular el hash en el navegador y registrar únicamente esa huella y la información necesaria para verificarla. El documento original permanece en el dispositivo del usuario.</p>
+        </details>
+        <details class="faq-item card">
+            <summary>¿Cómo se verificaría un registro?</summary>
+            <p>Se recalcula el hash del archivo original y se compara con el registrado. La prueba de sellado permite comprobar su coincidencia y vincularla a una marca de tiempo de la cadena. Un archivo modificado no coincidirá con la huella inicial.</p>
+        </details>
+        <details class="faq-item card">
+            <summary>¿El registro demuestra automáticamente que soy el autor?</summary>
+            <p>No. Una prueba criptográfica aporta evidencia de integridad y anterioridad, pero por sí sola no acredita quién creó la obra ni resuelve la titularidad de derechos. No sustituye una valoración jurídica cuando existe una disputa.</p>
+        </details>
+        <details class="faq-item card">
+            <summary>¿Qué planes de contratación existen?</summary>
+            <p>El modelo planteado es Freemium: un plan gratuito de entrada, Pro para profesionales, Estudio para equipos, Empresa a medida y un Pack Puntual. Puedes consultar los precios orientativos en la <a href="producto.html">página de producto</a>.</p>
+        </details>
+        <details class="faq-item card">
+            <summary>¿Puedo contratar un plan o registrar un archivo ahora?</summary>
+            <p>Esta web presenta un prototipo académico de Proofly. No procesa pagos ni proporciona un servicio blockchain de producción. Las funcionalidades y precios descritos son ilustrativos.</p>
+        </details>
+        <details class="faq-item card">
+            <summary>¿Qué pasa con el formulario de contacto?</summary>
+            <p>JavaScript comprueba que los campos se han rellenado correctamente y muestra un resultado en pantalla. El formulario no transmite los datos del mensaje a un servidor ni realiza un envío de correo.</p>
+        </details>
+    </section>
+
+    <section class="legal-seccion" id="condiciones" aria-labelledby="condiciones-titulo">
+        <h2 id="condiciones-titulo">Condiciones de uso</h2>
+        <article class="card">
+            <h3>Finalidad y límites de la demostración</h3>
+            <p>Proofly es una startup ficticia desarrollada como proyecto universitario. Los planes, precios y funcionalidades se muestran con fines informativos y educativos; no constituyen una oferta contractual ni generan cobros.</p>
+            <ul class="legal-lista">
+                <li>Utiliza la web de forma responsable y respeta los derechos de terceros.</li>
+                <li>No introduzcas documentos, mensajes ni datos confidenciales o personales reales en las demostraciones.</li>
+                <li>Conserva siempre tus archivos originales. Una huella digital no permite recuperar su contenido.</li>
+                <li>El sellado de tiempo no sustituye un registro oficial ni una prueba completa de autoría.</li>
+            </ul>
+        </article>
+    </section>
+
+    <section class="legal-seccion" id="privacidad" aria-labelledby="privacidad-titulo">
+        <h2 id="privacidad-titulo">Política de privacidad</h2>
+        <article class="card">
+            <h3>Datos introducidos en el formulario</h3>
+            <p>El formulario de contacto se valida localmente mediante JavaScript. Esta demostración no dispone de un servidor propio para recibir, almacenar o gestionar esos datos y no envía correos.</p>
+            <p>Utiliza únicamente datos de ejemplo. Proofly no incorpora sistemas de registro de usuarios, pagos, publicidad ni analítica en el formulario.</p>
+            <h3>Servicios externos</h3>
+            <p>La web se aloja en GitHub Pages. El proveedor de alojamiento puede tratar datos técnicos de acceso conforme a su <a href="https://docs.github.com/es/site-policy/privacy-policies/github-general-privacy-statement" target="_blank" rel="noopener noreferrer">declaración de privacidad</a>. Los enlaces a otros sitios están sujetos a sus propias políticas.</p>
+            <p>Antes de lanzar un servicio real sería necesario establecer un responsable del tratamiento, definir los fines, bases y plazos de conservación, informar sobre derechos y revisar el registro de hashes en blockchain conforme a la normativa aplicable.</p>
+        </article>
+    </section>
+
+    <section class="legal-seccion" id="aviso-legal" aria-labelledby="aviso-titulo">
+        <h2 id="aviso-titulo">Aviso legal</h2>
+        <article class="card">
+            <h3>Identificación del proyecto</h3>
+            <p>Proofly es un proyecto académico del Grupo B2-4 de Fundamentos de Ingeniería Informática, Universidad Francisco de Vitoria, curso 2026/2027. No es una empresa constituida ni un prestador comercial operativo.</p>
+            <p>El código se distribuye bajo la licencia MIT incluida en el <a href="https://github.com/MarioRicoBermejo/Proofly" target="_blank" rel="noopener noreferrer">repositorio del proyecto</a>. Las marcas y recursos de terceros conservan sus propios derechos y licencias.</p>
+            <p>Si necesitas información sobre el funcionamiento del prototipo, visita la <a href="contacto.html">página de contacto</a>.</p>
+        </article>
+    </section>
+</main>
+<footer>
+    <div class="footer-container">
+        <span>© 2026 Proofly. Proyecto académico UFV.</span>
+        <span><a href="legal-faq.html">FAQ y Aviso Legal</a> · <a href="contacto.html">Contacto</a></span>
+    </div>
+</footer>
+</body>
+</html>
