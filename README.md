@@ -60,7 +60,7 @@ Somos cuatro en el grupo y nos hemos repartido los siete roles de una startup pa
 
 - **Nicolás Prudencio Salvador (CEO y CFO):** se encarga de la idea general, la página de *Sobre nosotros*, el modelo de negocio y los planes, el resumen de costes y riesgos, y la búsqueda de socios. *Por qué estos roles:* me interesaba llevar la parte de organización del grupo, redactar la documentación y plantear el modelo de negocio y los costes para que la idea tuviera sentido.
 - **Aitor Solís Martínez (CTO y COO):** lleva el repositorio, Git/GitHub, la publicación en GitHub Pages, el formulario de contacto y los textos legales/FAQ. *Por qué estos roles:* La parte técnica me interesa especialmente y estos roles me permiten trabajar tanto en el desarrollo de la web como en la organización e integración de las aportaciones del equipo.
-- **Mario Rico Bermejo (CPO y UX/UI Lead):** define cómo es el producto, el mapa de navegación, el diseño visual y el CSS común para toda la web. *Por qué estos roles:* [Pendiente - Mario].
+- **Mario Rico Bermejo (CPO y UX/UI Lead):** Mario Rico Bermejo (CPO y UX/UI Lead): define cómo es el producto y desarrolla la página de Producto, elabora el mapa de navegación (sitemap), diseña la identidad visual y crea el CSS común para toda la web, además de redactar el apartado de Diseño del producto en la documentación.
 - **Zhuo Zhuo Weng (CMO):** hace la página principal (`index.html`), el enfoque comercial, el organigrama, el blog y las imágenes. *Por qué estos roles:* [Pendiente - Zhuo Zhuo].
 
 ## Tecnologías usadas
