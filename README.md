@@ -59,13 +59,20 @@ Hemos planteado un modelo **Freemium** para que cualquiera pueda probar Proofly 
 Somos cuatro en el grupo y nos hemos repartido los siete roles de una startup para equilibrar el trabajo:
 
 - **Nicolás Prudencio Salvador (CEO y CFO):** se encarga de la idea general, la página de *Sobre nosotros*, el modelo de negocio y los planes, el resumen de costes y riesgos, y la búsqueda de socios. *Por qué estos roles:* [añade en una línea el motivo real, por ejemplo: "se me da bien organizar el trabajo, plantear la parte de negocio y redactar la documentación"].
-- **Aitor Solís Martínez (CTO y COO):** lleva el repositorio, Git/GitHub, la publicación en GitHub Pages, el formulario de contacto y los textos legales/FAQ. *Por qué estos roles:* [Pendiente - Aitor].
+- **Aitor Solís Martínez (CTO y COO):** lleva el repositorio, Git/GitHub, la publicación en GitHub Pages, el formulario de contacto y los textos legales/FAQ. *Por qué estos roles:* La parte técnica me interesa especialmente y estos roles me permiten trabajar tanto en el desarrollo de la web como en la organización e integración de las aportaciones del equipo.
 - **Mario Rico Bermejo (CPO y UX/UI Lead):** define cómo es el producto, el mapa de navegación, el diseño visual y el CSS común para toda la web. *Por qué estos roles:* [Pendiente - Mario].
 - **Zhuo Zhuo Weng (CMO):** hace la página principal (`index.html`), el enfoque comercial, el organigrama, el blog y las imágenes. *Por qué estos roles:* [Pendiente - Zhuo Zhuo].
 
 ## Tecnologías usadas
 
-[Pendiente - Aitor: explicar brevemente para qué hemos usado HTML, CSS, JavaScript, Git/GitHub, GitHub Pages y Copilot.]
+- **HTML5:** para estructurar las páginas, los contenidos, el menú y el formulario de contacto mediante etiquetas semánticas.
+- **CSS3:** para aplicar la identidad visual común definida en `css/styles.css`, reutilizando los componentes y adaptando las páginas a diferentes tamaños de pantalla.
+- **JavaScript:** para comprobar los campos del formulario en el navegador, mostrar los errores y dar feedback cuando se validan correctamente.
+- **Git y GitHub:** para controlar las versiones, trabajar en un repositorio compartido y registrar las aportaciones mediante commits diferenciados.
+- **GitHub Pages:** es el alojamiento estático elegido para publicar el proyecto sin mantener un servidor propio. La activación depende de los permisos del propietario.
+- **Herramientas de IA:** se ha utilizado ChatGPT como apoyo para generar y revisar código y documentación de la parte técnica. GitHub también ofrece sugerencias de mensajes de commit mediante Copilot. El trabajo debe ser revisado por los integrantes antes de entregarlo.
+
+El prototipo utiliza tecnologías web estáticas. El sellado blockchain con SHA-256, marcas de tiempo y certificados es la propuesta técnica de Proofly; no hay un servicio de producción conectado en esta versión.
 
 ## Socios y ecosistema
 
@@ -78,11 +85,26 @@ Para que Proofly sea realista, hemos elegido cuatro empresas o proyectos reales 
 
 ## Cómo hemos trabajado
 
-[Pendiente - Aitor: contar cómo nos organizamos, las carpetas del proyecto y cómo fuimos subiendo cada parte.]
+Primero repartimos las páginas por roles y se definieron el mapa de navegación y los estilos comunes. Cada integrante ha ido añadiendo sus secciones al mismo repositorio para que todo quede integrado y sea fácil revisar los cambios. La parte de CTO y COO se ha incorporado al repositorio existente mediante commits separados para el JavaScript, el formulario, el apartado legal y FAQ, el perfil personal y la configuración de Git.
+
+La estructura del proyecto se organiza en:
+
+- `index.html`: página de inicio, a cargo de la persona responsable de marketing.
+- `public/`: páginas de contenido y perfiles personales.
+- `css/`: hoja de estilos global para mantener el mismo diseño.
+- `js/`: código de comportamiento, incluida la validación del formulario.
+- `images/`: fotografías y recursos gráficos.
+- `README.md`, `.gitignore` y `LICENSE`: documentación, exclusiones de archivos locales y licencia del código.
+
+Antes de cerrar la entrega quedará comprobar los enlaces de navegación, cargar las imágenes y validar el formulario en la web desplegada. Cuando todos los integrantes hayan terminado, se generará `changes.log` con `git log > changes.log` y se preparará el ZIP final.
 
 ## Problemas que nos encontramos
 
-[Pendiente - Aitor: apuntar los fallos técnicos o de Git/GitHub Pages que fueron saliendo y cómo los arreglamos.]
+- **Carpetas y archivos de configuración:** al integrar la parte técnica faltaban la carpeta `js/` y el archivo `.gitignore`. Se han añadido sin modificar la licencia ni los archivos de los compañeros.
+- **Coherencia de estilos y rutas:** para evitar tener diseños diferentes, se ha reutilizado `css/styles.css`. Como las páginas están dentro de `public/`, se enlazan los estilos y el script mediante rutas relativas con `../`.
+- **Limitación del formulario:** GitHub Pages aloja contenido estático y no recibe mensajes por sí solo. Por ello, la validación se realiza en el navegador y se informa de que el envío es una demostración, sin almacenar los datos.
+- **Permisos del repositorio:** la cuenta del CTO puede hacer commits, pero no acceder a las opciones de configuración. Queda pendiente que el propietario active GitHub Pages y compruebe el acceso del profesor.
+- **Integración final:** todavía es necesario incorporar la página de inicio, el equipo y las noticias, y unificar el nombre de la página Sobre Proofly en el sitemap con el archivo existente (`sobre-nosotros.html`). La fotografía real del perfil del CTO también está pendiente.
 
 ## Conclusiones
 
