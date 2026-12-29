@@ -5,7 +5,7 @@ Tu autoría, sellada con criptografía y verificable en segundos.
 Proofly es el proyecto de startup que hemos hecho para la asignatura de Fundamentos de Ingeniería Informática en la Universidad Francisco de Vitoria (Grupo B2-4). La idea sale de nuestra Práctica 1 sobre blockchain: queríamos convertir lo que investigamos en una herramienta sencilla y útil para el día a día.
 
 - **Web pública (GitHub Pages):** [Pendiente de poner el enlace]
-- **Repositorio:** [Pendiente de poner el enlace]
+- **Repositorio:**  https://marioricobermejo.github.io/Proofly/
 
 ## De qué va la web
 
