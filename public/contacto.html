@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Contacto | Proofly</title>
+    <link rel="stylesheet" href="../css/styles.css">
+    <style>
+        .contacto-grid { grid-template-columns: minmax(0, 3fr) minmax(0, 2fr); align-items: start; }
+        .contacto-grid h2 { margin-top: 0; }
+        .form-field { margin-bottom: 1.25rem; }
+        .form-field label { display: block; font-weight: 600; margin-bottom: 0.35rem; }
+        .form-field input:not([type="checkbox"]), .form-field select, .form-field textarea {
+            width: 100%; padding: 0.7rem 0.85rem; border: 1px solid var(--border);
+            border-radius: 6px; background: var(--surface); color: var(--text); font: inherit;
+        }
+        .form-field textarea { resize: vertical; min-height: 120px; }
+        .form-field input:focus, .form-field select:focus, .form-field textarea:focus {
+            outline: 2px solid var(--accent); outline-offset: 2px;
+        }
+        .form-field [aria-invalid="true"] { border-color: #b91c1c; }
+        .form-error { display: block; color: #b91c1c; font-size: 0.9rem; }
+        .form-help { color: var(--text-muted); font-size: 0.9rem; }
+        .consentimiento label { display: flex; align-items: flex-start; gap: 0.6rem; font-weight: 400; }
+        .consentimiento input { margin-top: 0.35rem; accent-color: var(--accent); }
+        .form-status:not(:empty) { padding: 0.8rem; margin-top: 1rem; border-radius: 6px; }
+        .form-status--error { color: #991b1b; background: #fee2e2; }
+        .form-status--ok { color: #166534; background: #dcfce7; }
+        .contacto-lateral p { margin-bottom: 1rem; }
+        @media (max-width: 720px) { .contacto-grid { grid-template-columns: 1fr; } }
+    </style>
+    <script src="../js/contacto.js" defer></script>
+</head>
+<body>
+<header class="navbar">
+    <div class="nav-container">
+        <a href="../index.html" class="brand">Proofly</a>
+        <nav>
+            <ul class="nav-links">
+                <li><a href="../index.html">Inicio</a></li>
+                <li><a href="producto.html">Producto</a></li>
+                <li><a href="sobre-nosotros.html">Sobre Proofly</a></li>
+                <li><a href="equipo.html">Equipo</a></li>
+                <li><a href="blog.html">Noticias</a></li>
+                <li><a href="socios.html">Socios</a></li>
+                <li><a href="contacto.html" class="active" aria-current="page">Contacto</a></li>
+            </ul>
+        </nav>
+    </div>
+</header>
+<main>
+    <section aria-labelledby="contacto-titulo">
+        <h1 id="contacto-titulo">Contacto</h1>
+        <p class="lead">¿Tienes dudas sobre Proofly, nuestros planes o el sellado digital? Cuéntanos qué necesitas.</p>
+    </section>
+    <div class="grid contacto-grid">
+        <section class="card" aria-labelledby="form-titulo">
+            <h2 id="form-titulo">Formulario de contacto</h2>
+            <p class="form-help">Todos los campos son obligatorios. Utiliza datos de prueba: este formulario no envía mensajes.</p>
+            <noscript><p>Activa JavaScript para poder validar el formulario.</p></noscript>
+            <form id="contacto-form" action="#" novalidate>
+                <div class="form-field">
+                    <label for="nombre">Nombre</label>
+                    <input type="text" id="nombre" autocomplete="name" required minlength="2" maxlength="80" aria-describedby="nombre-error">
+                    <span class="form-error" id="nombre-error" aria-live="polite"></span>
+                </div>
+                <div class="form-field">
+                    <label for="correo">Correo electrónico</label>
+                    <input type="email" id="correo" autocomplete="email" required maxlength="120" placeholder="ejemplo@correo.com" aria-describedby="correo-error">
+                    <span class="form-error" id="correo-error" aria-live="polite"></span>
+                </div>
+                <div class="form-field">
+                    <label for="asunto">Asunto</label>
+                    <select id="asunto" required aria-describedby="asunto-error">
+                        <option value="">Selecciona un motivo</option>
+                        <option value="producto">Información sobre el producto</option>
+                        <option value="planes">Planes y precios</option>
+                        <option value="tecnico">Consulta técnica</option>
+                        <option value="otro">Otro motivo</option>
+                    </select>
+                    <span class="form-error" id="asunto-error" aria-live="polite"></span>
+                </div>
+                <div class="form-field">
+                    <label for="mensaje">Mensaje</label>
+                    <textarea id="mensaje" rows="5" required minlength="10" maxlength="1000" aria-describedby="mensaje-ayuda mensaje-error"></textarea>
+                    <small class="form-help" id="mensaje-ayuda">Entre 10 y 1000 caracteres. No incluyas información confidencial.</small>
+                    <span class="form-error" id="mensaje-error" aria-live="polite"></span>
+                </div>
+                <div class="form-field consentimiento">
+                    <label for="privacidad">
+                        <input type="checkbox" id="privacidad" required aria-describedby="privacidad-error">
+                        <span>He leído la <a href="legal-faq.html#privacidad">información sobre privacidad</a>.</span>
+                    </label>
+                    <span class="form-error" id="privacidad-error" aria-live="polite"></span>
+                </div>
+                <button class="btn" type="submit">Validar consulta</button>
+                <p id="estado-formulario" class="form-status" role="status" aria-live="polite"></p>
+            </form>
+        </section>
+        <aside class="card contacto-lateral">
+            <h2>¿Cómo podemos ayudarte?</h2>
+            <h3>Consultas sobre Proofly</h3>
+            <p>Conoce el funcionamiento de los hashes, los certificados y las marcas de tiempo antes de elegir un plan.</p>
+            <a class="btn btn-outline" href="legal-faq.html#faq">Ver preguntas frecuentes</a>
+            <h2>Proyecto académico</h2>
+            <p>Proofly es una propuesta de startup del Grupo B2-4 de Fundamentos de Ingeniería Informática de la Universidad Francisco de Vitoria.</p>
+            <p>En esta versión estática no hay un servicio de atención comercial ni envío real de formularios.</p>
+            <a href="sobre-nosotros.html">Conocer el proyecto</a>
+        </aside>
+    </div>
+</main>
+<footer>
+    <div class="footer-container">
+        <span>© 2026 Proofly. Proyecto académico UFV.</span>
+        <span><a href="legal-faq.html">FAQ y Aviso Legal</a> · <a href="contacto.html">Contacto</a></span>
+    </div>
+</footer>
+</body>
+</html>
