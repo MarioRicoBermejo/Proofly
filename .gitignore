@@ -1,0 +1,18 @@
+# Archivos temporales del sistema
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Ajustes locales de editores
+.vscode/
+.idea/
+*.swp
+*~
+
+# Dependencias y configuración local
+node_modules/
+.env
+.env.*
+!.env.example
+
+# El archivo changes.log forma parte de la entrega y no se ignora.
