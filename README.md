@@ -104,7 +104,7 @@ Antes de cerrar la entrega quedará comprobar los enlaces de navegación, cargar
 - **Coherencia de estilos y rutas:** para evitar tener diseños diferentes, se ha reutilizado `css/styles.css`. Como las páginas están dentro de `public/`, se enlazan los estilos y el script mediante rutas relativas con `../`.
 - **Limitación del formulario:** GitHub Pages aloja contenido estático y no recibe mensajes por sí solo. Por ello, la validación se realiza en el navegador y se informa de que el envío es una demostración, sin almacenar los datos.
 - **Permisos del repositorio:** la cuenta del CTO puede hacer commits, pero no acceder a las opciones de configuración. Queda pendiente que el propietario active GitHub Pages y compruebe el acceso del profesor.
-- **Integración final:** todavía es necesario incorporar la página de inicio, el equipo y las noticias, y unificar el nombre de la página Sobre Proofly en el sitemap con el archivo existente (`sobre-nosotros.html`). La fotografía real del perfil del CTO también está pendiente.
+- **Integración final:** todavía es necesario incorporar la página de inicio, el equipo y las noticias, y unificar el nombre de la página Sobre Proofly en el sitemap con el archivo existente (`sobre-nosotros.html`). La fotografía real del CTO ya está incorporada en `images/foto-p2.svg`, que contiene la fotografía JPEG recortada y optimizada, tras un error en la subida directa del JPG.
 
 ## Conclusiones
 
