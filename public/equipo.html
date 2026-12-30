@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Equipo | Proofly</title>
+    <link rel="stylesheet" href="../css/styles.css">
+
+    <style>
+        .organigrama {
+            text-align: center;
+            margin: 2rem 0;
+        }
+
+        .direccion {
+            max-width: 350px;
+            margin: auto;
+        }
+
+        .linea {
+            width: 2px;
+            height: 35px;
+            background: var(--accent);
+            margin: auto;
+        }
+
+        .departamentos {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 1.25rem;
+            border-top: 2px solid var(--accent);
+            padding-top: 1.5rem;
+        }
+
+        .perfil {
+            text-align: center;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        .perfil img {
+            width: 140px;
+            height: 140px;
+            border-radius: 50%;
+            object-fit: cover;
+            margin-bottom: 1rem;
+            border: 3px solid var(--accent);
+        }
+
+        .perfil p {
+            margin-bottom: 1.5rem;
+        }
+
+        .perfil .btn {
+            margin-top: auto;
+        }
+
+        .miembros {
+            grid-template-columns: repeat(2, 1fr);
+        }
+
+        @media (max-width: 700px) {
+            .departamentos,
+            .miembros {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- BARRA DE NAVEGACIÓN -->
+    <header class="navbar">
+        <div class="nav-container">
+            <a href="../index.html" class="brand">Proofly</a>
+
+            <nav>
+                <ul class="nav-links">
+                    <li><a href="../index.html">Inicio</a></li>
+                    <li><a href="producto.html">Producto</a></li>
+                    <li><a href="sobre-nosotros.html">Startup</a></li>
+                    <li><a href="equipo.html" class="active">Equipo</a></li>
+                    <li><a href="blog.html">Noticias</a></li>
+                    <li><a href="socios.html">Socios</a></li>
+                    <li><a href="contacto.html">Contacto</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+
+        <!-- PRESENTACIÓN -->
+        <section>
+            <span class="badge">Nuestro equipo</span>
+
+            <h1>Las personas detrás de Proofly</h1>
+
+            <p class="lead">
+                Somos cuatro estudiantes de Ingeniería Informática de
+                la Universidad Francisco de Vitoria que compartimos
+                un mismo objetivo: acercar la tecnología blockchain
+                a las personas mediante una solución sencilla,
+                accesible y útil.
+            </p>
+        </section>
+
+        <!-- ORGANIGRAMA -->
+        <section>
+            <h2>Organigrama de la empresa</h2>
+
+            <p>
+                En Proofly hemos distribuido las responsabilidades
+                entre cuatro áreas para garantizar una buena
+                organización y coordinación del proyecto.
+            </p>
+
+            <div class="organigrama">
+
+                <div class="card direccion">
+                    <span class="badge">CEO y CFO</span>
+                    <h3>Nicolás Prudencio Salvador</h3>
+                    <p>Dirección general y finanzas</p>
+                </div>
+
+                <div class="linea"></div>
+
+                <div class="departamentos">
+
+                    <div class="card">
+                        <span class="badge">CTO y COO</span>
+                        <h3>Aitor Solís Martínez</h3>
+                        <p>Tecnología y operaciones</p>
+                    </div>
+
+                    <div class="card">
+                        <span class="badge">CPO y UX/UI Lead</span>
+                        <h3>Mario Rico Bermejo</h3>
+                        <p>Producto y diseño</p>
+                    </div>
+
+                    <div class="card">
+                        <span class="badge">CMO</span>
+                        <h3>Zhuo Zhuo Weng</h3>
+                        <p>Marketing y comunicación</p>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- PERFILES DEL EQUIPO -->
+        <section>
+            <h2>Conoce a nuestros integrantes</h2>
+
+            <div class="grid miembros">
+
+                <!-- PERSONA 1 -->
+                <article class="card perfil">
+
+                    <img src="../images/foto-p1.jpeg"
+                         alt="Nicolás Prudencio Salvador">
+
+                    <h3>Nicolás Prudencio Salvador</h3>
+
+                    <span class="badge">CEO y CFO</span>
+
+                    <p>
+                        Responsable de la dirección estratégica y
+                        financiera de Proofly. Define los objetivos
+                        de la empresa, el modelo de negocio y las
+                        oportunidades de crecimiento.
+                    </p>
+
+                    <a href="perfil-p1.html" class="btn">
+                        Ver perfil
+                    </a>
+
+                </article>
+
+                <!-- PERSONA 2 -->
+                <article class="card perfil">
+
+                    <img src="../images/foto-p2.svg"
+                         alt="Aitor Solís Martínez">
+
+                    <h3>Aitor Solís Martínez</h3>
+
+                    <span class="badge">CTO y COO</span>
+
+                    <p>
+                        Responsable de la infraestructura tecnológica
+                        y las operaciones de Proofly. Coordina los
+                        aspectos técnicos y el funcionamiento de
+                        la plataforma.
+                    </p>
+
+                    <a href="perfil-p2.html" class="btn">
+                        Ver perfil
+                    </a>
+
+                </article>
+
+                <!-- PERSONA 3 -->
+                <article class="card perfil">
+
+                    <img src="../images/foto-p3.jpg"
+                         alt="Mario Rico Bermejo">
+
+                    <h3>Mario Rico Bermejo</h3>
+
+                    <span class="badge">CPO y UX/UI Lead</span>
+
+                    <p>
+                        Responsable del desarrollo del producto y
+                        de la experiencia de usuario. Se encarga
+                        del diseño visual, la accesibilidad y la
+                        facilidad de uso de la plataforma.
+                    </p>
+
+                    <a href="perfil-p3.html" class="btn">
+                        Ver perfil
+                    </a>
+
+                </article>
+
+                <!-- PERSONA 4 -->
+                <article class="card perfil">
+
+                    <img src="../images/foto-p4.jpg"
+                         alt="Zhuo Zhuo Weng">
+
+                    <h3>Zhuo Zhuo Weng</h3>
+
+                    <span class="badge">CMO</span>
+
+                    <p>
+                        Responsable de la estrategia de marketing
+                        y comunicación de Proofly. Su función es
+                        transmitir el valor de nuestra plataforma,
+                        gestionar los contenidos y conectar con
+                        nuestro público objetivo.
+                    </p>
+
+                    <a href="perfil-p4.html" class="btn">
+                        Ver perfil
+                    </a>
+
+                </article>
+
+            </div>
+        </section>
+
+        <!-- CONTACTO -->
+        <section>
+            <h2>¿Quieres saber más sobre nosotros?</h2>
+
+            <p class="lead">
+                Si tienes alguna pregunta sobre Proofly o quieres
+                conocer mejor nuestro proyecto, puedes ponerte
+                en contacto con nosotros.
+            </p>
+
+            <a href="contacto.html" class="btn">
+                Contactar
+            </a>
+
+        </section>
+
+    </main>
+
+    <!-- PIE DE PÁGINA -->
+    <footer>
+        <div class="footer-container">
+
+            <p>© 2026 Proofly | Universidad Francisco de Vitoria | Grupo B2-4</p>
+
+            <div>
+                <a href="contacto.html">Contacto</a> |
+                <a href="legal-faq.html">Legal y FAQ</a> |
+                <a href="socios.html">Socios</a>
+            </div>
+
+        </div>
+    </footer>
+
+</body>
+</html>
