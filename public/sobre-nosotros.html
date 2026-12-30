@@ -5,6 +5,135 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Sobre nosotros | Proofly</title>
   <link rel="stylesheet" href="../css/styles.css">
+  <style>
+    .about-card--history p:not(:last-child) {
+      margin-bottom: 1rem;
+    }
+
+    .history-timeline {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 1rem;
+      margin-top: 1.5rem;
+      padding-top: 1.5rem;
+      border-top: 1px solid #e5e7eb;
+    }
+
+    .timeline-item {
+      background: #f8fafc;
+      border: 1px solid #e2e8f0;
+      border-radius: 10px;
+      padding: 1rem;
+    }
+
+    .timeline-year {
+      display: inline-block;
+      background: #eff6ff;
+      color: #2563eb;
+      font-weight: 700;
+      font-size: 0.85rem;
+      padding: 0.2rem 0.65rem;
+      border-radius: 999px;
+      margin-bottom: 0.5rem;
+    }
+
+    .timeline-item p {
+      margin: 0;
+      font-size: 0.92rem;
+      line-height: 1.45;
+    }
+
+    .about-card--mission::before,
+    .about-card--vision::before {
+      content: "";
+      display: block;
+      width: 40px;
+      height: 4px;
+      background: #2563eb;
+      border-radius: 999px;
+      margin-bottom: 0.85rem;
+    }
+
+    .about-section .about-grid-2x2 {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 1.5rem;
+    }
+
+    .about-icon {
+      width: 44px;
+      height: 44px;
+      background: #eff6ff;
+      border-radius: 10px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 1rem;
+    }
+
+    .energy-chart {
+      width: 100%;
+      max-width: 820px;
+      height: auto;
+      display: block;
+      margin: 2rem auto 0;
+    }
+
+    .about-card--team-member {
+      display: flex;
+      flex-direction: column;
+    }
+
+    .member-footer {
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+      margin-top: auto;
+      padding-top: 1rem;
+      border-top: 1px solid #e5e7eb;
+    }
+
+    .member-avatar {
+      width: 38px;
+      height: 38px;
+      flex-shrink: 0;
+      border-radius: 50%;
+      background: #eff6ff;
+      color: #2563eb;
+      font-weight: 700;
+      font-size: 0.85rem;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .about-card--team-member .about-card__member-name {
+      margin: 0;
+      font-weight: 600;
+      color: #111827;
+    }
+
+    .team-cta {
+      margin-top: 1.5rem;
+      text-align: right;
+      font-weight: 600;
+    }
+
+    .team-cta a {
+      color: #2563eb;
+    }
+
+    @media (max-width: 700px) {
+      .history-timeline,
+      .about-section .about-grid-2x2 {
+        grid-template-columns: 1fr;
+      }
+
+      .team-cta {
+        text-align: left;
+      }
+    }
+  </style>
 </head>
 <body>
   <header class="navbar">
@@ -35,6 +164,20 @@
         <h2 id="history-title">Historia del proyecto</h2>
         <p>Proofly nació en 2026 a partir de una investigación realizada en la asignatura de Fundamentos de Ingeniería Informática en la Universidad Francisco de Vitoria. Tras analizar en equipo (Grupo B2-4) el funcionamiento y la evolución de las tecnologías de registro distribuido más allá de las criptomonedas, cuatro integrantes decidimos convertir ese estudio en una solución práctica para un problema cotidiano: diseñadores, programadores, músicos, fotógrafos y pequeñas empresas comparten archivos digitales cada día sin una forma rápida, económica y privada de acreditar que existían en una fecha concreta.</p>
         <p>La idea parte directamente del origen histórico de blockchain: en 1991, Stuart Haber y W. Scott Stornetta diseñaron marcas de tiempo digitales mediante funciones hash, y en 1993, junto a Dave Bayer, incorporaron los árboles de Merkle para agrupar múltiples documentos de forma eficiente. Frente a las bases de datos tradicionales —centralizadas, editables y con un punto único de fallo que obliga a confiar ciegamente en un administrador—, Proofly aprovecha el enfoque append-only (solo añadir y leer) de blockchain para ofrecer un testigo digital verificable. Además, la plataforma calcula la huella criptográfica del archivo en el propio navegador para que el documento original no tenga que subirse a servidores de terceros.</p>
+        <div class="history-timeline" aria-label="Hitos históricos del proyecto">
+          <div class="timeline-item">
+            <span class="timeline-year">1991</span>
+            <p>Haber y Stornetta proponen marcas de tiempo digitales basadas en funciones hash.</p>
+          </div>
+          <div class="timeline-item">
+            <span class="timeline-year">1993</span>
+            <p>Se incorporan los árboles de Merkle junto a Dave Bayer para agrupar registros.</p>
+          </div>
+          <div class="timeline-item">
+            <span class="timeline-year">2026</span>
+            <p>Nace Proofly en la UFV (Grupo B2-4) aplicando ese enfoque en el navegador.</p>
+          </div>
+        </div>
       </article>
     </section>
 
@@ -51,52 +194,91 @@
 
     <section class="about-section" id="objetivos" aria-labelledby="objectives-title">
       <h2 id="objectives-title">Objetivos de la startup</h2>
-      <div class="grid">
+      <div class="grid about-grid-2x2">
         <article class="about-card about-card--objective card">
+          <div class="about-icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#2563eb" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <polygon points="12 2 2 7 12 12 22 7 12 2"></polygon>
+              <polyline points="2 12 12 17 22 12"></polyline>
+              <polyline points="2 17 12 22 22 17"></polyline>
+            </svg>
+          </div>
           <h3>Simplicidad frente a la barrera tecnológica</h3>
           <p>Reducir el sellado a tres pasos claros (seleccionar archivo, generar huella local y descargar certificado) para facilitar la adopción más allá del perfil técnico y superar la brecha de conocimiento y edad que frena el uso de blockchain.</p>
         </article>
         <article class="about-card about-card--objective card">
+          <div class="about-icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#2563eb" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+              <path d="m9 12 2 2 4-4"></path>
+            </svg>
+          </div>
           <h3>Privacidad desde el diseño</h3>
           <p>Calcular únicamente el resumen criptográfico SHA-256 (huella de 256 bits) en el dispositivo del usuario, de modo que el contenido original no se almacena en la cadena y se equilibra la transparencia del registro con la protección de datos contemplada en el RGPD y las directrices 02/2025 del Comité Europeo de Protección de Datos (EDPB).</p>
         </article>
         <article class="about-card about-card--objective card">
+          <div class="about-icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#2563eb" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="7.5" cy="15.5" r="5.5"></circle>
+              <path d="m21 2-9.6 9.6"></path>
+              <path d="m15.5 7.5 3 3L22 7l-3-3"></path>
+            </svg>
+          </div>
           <h3>Autoría y verificación ligeras</h3>
           <p>Integrar firmas digitales mediante criptografía asimétrica (clave pública y privada) y árboles de Merkle, permitiendo comprobar con una prueba de Merkle que un archivo concreto pertenece a un lote sellado sin tener que descargar todo el registro.</p>
         </article>
         <article class="about-card about-card--objective card">
+          <div class="about-icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#2563eb" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10Z"></path>
+              <path d="M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12"></path>
+            </svg>
+          </div>
           <h3>Eficiencia y sostenibilidad</h3>
           <p>Evitar redes intensivas en energía basadas en Proof of Work (PoW) y apoyarse en redes Proof of Stake (PoS) —como Ethereum tras la transición que redujo su gasto eléctrico en más del 99 %— combinadas con soluciones de Capa 2 (Rollups) que comprimen múltiples registros en un solo lote.</p>
         </article>
       </div>
-      <img src="../images/consumo-energia.svg" alt="Comparativa ilustrativa de consumo energético entre Proof of Work y Proof of Stake" style="max-width: 100%; height: auto; display: block; margin: 28px auto 0;">
+      <img class="energy-chart" src="../images/consumo-energia.svg" alt="Comparativa ilustrativa de consumo energético entre Proof of Work y Proof of Stake">
     </section>
 
     <section class="about-section" id="estructura-organizativa" aria-labelledby="team-title">
       <h2 id="team-title">Estructura organizativa</h2>
       <p>De los autores del estudio inicial, cuatro integrantes conforman el equipo fundador de Proofly, repartiendo los siete roles clave de una startup tecnológica en fase temprana:</p>
-      <div class="grid">
+      <div class="grid about-grid-2x2">
         <article class="about-card about-card--team-member card">
           <h3>Dirección Ejecutiva y Financiera (CEO + CFO)</h3>
           <p>Define la estrategia global, el modelo de negocio, los precios, el análisis de costes/riesgos y la relación con socios del ecosistema.</p>
-          <p class="about-card__member-name">Nicolás Prudencio Salvador</p>
+          <div class="member-footer">
+            <span class="member-avatar" aria-hidden="true">NP</span>
+            <p class="about-card__member-name">Nicolás Prudencio Salvador</p>
+          </div>
         </article>
         <article class="about-card about-card--team-member card">
           <h3>Dirección Técnica y de Operaciones (CTO + COO)</h3>
           <p>Supervisa la arquitectura web, el repositorio, el flujo interno de trabajo y el despliegue del proyecto.</p>
-          <p class="about-card__member-name">Aitor Solís Martínez</p>
+          <div class="member-footer">
+            <span class="member-avatar" aria-hidden="true">AS</span>
+            <p class="about-card__member-name">Aitor Solís Martínez</p>
+          </div>
         </article>
         <article class="about-card about-card--team-member card">
           <h3>Dirección de Producto y Diseño (CPO + UX/UI Lead)</h3>
           <p>Define la propuesta funcional, el mapa de navegación, la experiencia de usuario y la identidad visual.</p>
-          <p class="about-card__member-name">Mario Rico Bermejo</p>
+          <div class="member-footer">
+            <span class="member-avatar" aria-hidden="true">MR</span>
+            <p class="about-card__member-name">Mario Rico Bermejo</p>
+          </div>
         </article>
         <article class="about-card about-card--team-member card">
           <h3>Dirección de Marketing y Comunicación (CMO)</h3>
           <p>Dirige la marca, los contenidos de la portada, el blog divulgativo y la captación de usuarios.</p>
-          <p class="about-card__member-name">Zhuo Zhuo Weng</p>
+          <div class="member-footer">
+            <span class="member-avatar" aria-hidden="true">ZW</span>
+            <p class="about-card__member-name">Zhuo Zhuo Weng</p>
+          </div>
         </article>
       </div>
+      <p class="team-cta"><a href="equipo.html">Conocer al equipo completo →</a></p>
     </section>
   </main>
 
