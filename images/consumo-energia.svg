@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 240" width="640" height="240" role="img" aria-label="Comparativa ilustrativa de consumo energético entre Proof of Work y Proof of Stake">
+  <style>
+    .font { font-family: system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif; }
+  </style>
+
+  <rect x="10" y="10" width="620" height="220" rx="14" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5" />
+  <text x="38" y="46" font-size="16" font-weight="700" fill="#0f172a" class="font">Comparativa ilustrativa de consumo energético</text>
+  <text x="38" y="68" font-size="12" fill="#64748b" class="font">Referencia: transición de Ethereum de Proof of Work (PoW) a Proof of Stake (PoS)</text>
+
+  
+  <text x="38" y="110" font-size="13" font-weight="600" fill="#334155" class="font">Proof of Work (antes)</text>
+  <text x="602" y="110" text-anchor="end" font-size="12" fill="#64748b" class="font">Referencia base (100 %)</text>
+  <rect x="38" y="120" width="564" height="22" rx="11" fill="#f1f5f9" />
+  <rect x="38" y="120" width="564" height="22" rx="11" fill="#94a3b8" />
+
+  
+  <text x="38" y="170" font-size="13" font-weight="600" fill="#0f172a" class="font">Proof of Stake (actual)</text>
+  <text x="602" y="170" text-anchor="end" font-size="12" font-weight="700" fill="#15803d" class="font">Reducción &gt; 99 %</text>
+  <rect x="38" y="180" width="564" height="22" rx="11" fill="#f1f5f9" />
+  <rect x="38" y="180" width="8" height="22" rx="4" fill="#16a34a" />
+</svg>

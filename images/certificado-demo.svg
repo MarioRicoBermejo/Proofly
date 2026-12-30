@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 380" width="640" height="380" role="img" aria-label="Ejemplo ficticio de certificado de autoría digital de Proofly">
+  <style>
+    .font { font-family: system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif; }
+    .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+  </style>
+
+  
+  <rect x="20" y="16" width="600" height="348" rx="16" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5" />
+
+  
+  <path d="M20 32 a16 16 0 0 1 16 -16 h568 a16 16 0 0 1 16 16 v64 h-600 z" fill="#0f172a" />
+  <path d="M58 40 l14 5 v12 c0 9 -6 15 -14 18 c-8 -3 -14 -9 -14 -18 v-12 z" fill="#2563eb" />
+  <polyline points="52,56 57,61 65,51" fill="none" stroke="#ffffff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+  <text x="84" y="56" font-size="20" font-weight="700" fill="#ffffff" class="font">Proofly</text>
+  <text x="84" y="74" font-size="10.5" font-weight="600" fill="#93c5fd" letter-spacing="0.8" class="font">CERTIFICADO DE AUTORÍA DIGITAL (DEMO)</text>
+
+  
+  <rect x="434" y="42" width="158" height="28" rx="14" fill="#dcfce7" />
+  <polyline points="448,56 452,60 459,52" fill="none" stroke="#15803d" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" />
+  <text x="466" y="60" font-size="11" font-weight="700" fill="#15803d" class="font">SELLO DE EJEMPLO</text>
+
+  
+  <text x="48" y="132" font-size="10" font-weight="700" fill="#64748b" letter-spacing="0.7" class="font">ARCHIVO REGISTRADO</text>
+  <text x="48" y="155" font-size="15.5" font-weight="700" fill="#0f172a" class="font">proyecto-final-v2.pdf</text>
+  <line x1="48" y1="172" x2="424" y2="172" stroke="#e2e8f0" stroke-width="1" />
+
+  
+  <text x="48" y="196" font-size="10" font-weight="700" fill="#64748b" letter-spacing="0.7" class="font">FECHA Y HORA (UTC)</text>
+  <text x="48" y="218" font-size="13.5" font-weight="600" fill="#0f172a" class="font">2026-11-15  ·  10:24:08</text>
+
+  <text x="246" y="196" font-size="10" font-weight="700" fill="#64748b" letter-spacing="0.7" class="font">RED DE REGISTRO</text>
+  <text x="246" y="218" font-size="13.5" font-weight="600" fill="#0f172a" class="font">Polygon (Capa 2 · Demo)</text>
+  <line x1="48" y1="234" x2="424" y2="234" stroke="#e2e8f0" stroke-width="1" />
+
+  
+  <text x="48" y="256" font-size="10" font-weight="700" fill="#64748b" letter-spacing="0.7" class="font">HUELLA CRIPTOGRÁFICA (SHA-256 ILUSTRATIVA)</text>
+  <rect x="48" y="266" width="376" height="38" rx="8" fill="#f1f5f9" stroke="#e2e8f0" stroke-width="1" />
+  <text x="64" y="289" font-size="11.5" fill="#1e293b" class="mono">a7f9c2d4e8b1035f6c2a9d4e7b801f32...4c8e</text>
+
+  
+  <rect x="456" y="130" width="128" height="128" rx="10" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5" />
+  
+  <rect x="470" y="144" width="30" height="30" fill="none" stroke="#0f172a" stroke-width="5" />
+  <rect x="479" y="153" width="12" height="12" fill="#0f172a" />
+  <rect x="540" y="144" width="30" height="30" fill="none" stroke="#0f172a" stroke-width="5" />
+  <rect x="549" y="153" width="12" height="12" fill="#0f172a" />
+  <rect x="470" y="214" width="30" height="30" fill="none" stroke="#0f172a" stroke-width="5" />
+  <rect x="479" y="223" width="12" height="12" fill="#0f172a" />
+  
+  <rect x="512" y="144" width="8" height="8" fill="#0f172a" />
+  <rect x="524" y="156" width="8" height="8" fill="#0f172a" />
+  <rect x="512" y="168" width="8" height="8" fill="#0f172a" />
+  <rect x="470" y="186" width="12" height="10" fill="#0f172a" />
+  <rect x="492" y="186" width="16" height="10" fill="#0f172a" />
+  <rect x="518" y="186" width="12" height="10" fill="#0f172a" />
+  <rect x="542" y="186" width="14" height="10" fill="#0f172a" />
+  <rect x="562" y="186" width="8" height="16" fill="#0f172a" />
+  <rect x="512" y="206" width="14" height="10" fill="#0f172a" />
+  <rect x="538" y="208" width="10" height="10" fill="#0f172a" />
+  <rect x="556" y="216" width="14" height="14" fill="#0f172a" />
+  <rect x="514" y="228" width="10" height="16" fill="#0f172a" />
+  <rect x="532" y="232" width="16" height="12" fill="#0f172a" />
+  <text x="520" y="278" text-anchor="middle" font-size="11" font-weight="600" fill="#475569" class="font">Código de verificación</text>
+  <text x="520" y="294" text-anchor="middle" font-size="10" fill="#94a3b8" class="font">(simulación sin red real)</text>
+
+  
+  <line x1="48" y1="322" x2="592" y2="322" stroke="#e2e8f0" stroke-width="1" />
+  <text x="48" y="344" font-size="11" fill="#64748b" class="font">El archivo original permanece en el equipo del usuario. Solo se registra su huella criptográfica.</text>
+</svg>
