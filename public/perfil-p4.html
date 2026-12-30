@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Perfil CMO | Proofly</title>
+  <link rel="stylesheet" href="../css/styles.css" />
+
+  <style>
+    .perfil-hero {
+      display: flex;
+      align-items: center;
+      gap: 2rem;
+      flex-wrap: wrap;
+      margin-bottom: 2rem;
+    }
+
+    .perfil-foto {
+      width: 180px;
+      height: 180px;
+      object-fit: cover;
+      border-radius: 50%;
+      border: 4px solid var(--accent);
+      box-shadow: var(--shadow);
+    }
+
+    .perfil-info {
+      flex: 1;
+      min-width: 260px;
+    }
+
+    .perfil-links {
+      display: flex;
+      gap: 0.75rem;
+      flex-wrap: wrap;
+      margin-top: 1rem;
+    }
+
+    .cv-lista {
+      padding-left: 1.25rem;
+      margin-top: 0.5rem;
+    }
+
+    .cv-lista li {
+      margin-bottom: 0.45rem;
+    }
+  </style>
+</head>
+
+<body>
+
+  <header class="navbar">
+    <div class="nav-container">
+      <a href="../index.html" class="brand">Proofly</a>
+
+      <nav>
+        <ul class="nav-links">
+          <li><a href="../index.html">Inicio</a></li>
+          <li><a href="producto.html">Producto</a></li>
+          <li><a href="sobre-nosotros.html">Sobre Proofly</a></li>
+          <li><a href="equipo.html" class="active">Equipo</a></li>
+          <li><a href="blog.html">Noticias</a></li>
+          <li><a href="socios.html">Socios</a></li>
+          <li><a href="contacto.html">Contacto</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <p style="margin-bottom: 1.5rem;">
+      <a href="equipo.html">← Volver al equipo</a>
+    </p>
+
+    <!-- PRESENTACIÓN PERSONAL -->
+
+    <section class="perfil-hero card">
+
+      <img src="../images/foto-p4.jpg"
+           alt="Foto de Zhuo Zhuo Weng"
+           class="perfil-foto" />
+
+      <div class="perfil-info">
+
+        <span class="badge">CMO</span>
+
+        <h1>Zhuo Zhuo Weng</h1>
+
+        <p class="lead" style="margin-bottom: 0.75rem;">
+          Estudiante de 1.º del Grado en Ingeniería Informática
+          en la Universidad Francisco de Vitoria y responsable
+          de Marketing y Comunicación en Proofly.
+        </p>
+
+        <div class="perfil-links">
+
+          <a href="https://github.com/Zh-gif855"
+             target="_blank"
+             rel="noopener noreferrer"
+             class="btn">GitHub</a>
+
+          <a href="mailto:9607640@alumnos.ufv.es"
+             class="btn btn-outline">Correo académico</a>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- BIOGRAFÍA Y ROL -->
+
+    <section>
+
+      <h2>Sobre mí y mi rol en Proofly</h2>
+
+      <div class="card">
+
+
+
+        <p>
+          Como <strong>CMO</strong> (Chief Marketing Officer)
+          en Proofly, me encargo de la estrategia de marketing
+          y comunicación del proyecto. Mi principal objetivo
+          es conseguir que cualquier persona pueda entender
+          qué ofrece nuestra plataforma y cómo puede beneficiarse
+          de ella, independientemente de sus conocimientos
+          sobre blockchain.
+        </p>
+
+        <br>
+
+        <p>
+          Dentro del desarrollo de la web, soy responsable
+          de la página principal, la presentación del equipo,
+          la elaboración de contenidos del blog y la gestión
+          de los recursos gráficos de la plataforma.
+        </p>
+
+      </div>
+    </section>
+
+    <!-- CURRÍCULUM -->
+
+    <section>
+
+      <h2>Currículum resumido</h2>
+
+      <div class="grid">
+
+        <!-- FORMACIÓN -->
+
+        <div class="card">
+
+          <h3>Formación y perfil</h3>
+
+          <ul class="cv-lista">
+
+            <li>
+              <strong>Grado en Ingeniería Informática</strong>
+              — Universidad Francisco de Vitoria
+              (2026 - actualidad).
+            </li>
+
+            <li>
+              <strong>Bachillerato y PAU</strong>
+              — completados en Castilla y León.
+            </li>
+
+            
+
+          </ul>
+
+        </div>
+
+        <!-- HABILIDADES -->
+
+        <div class="card">
+
+          <h3>Habilidades</h3>
+
+          <ul class="cv-lista">
+
+            <li>
+              <strong>Desarrollo web:</strong>
+              HTML5 y CSS.
+            </li>
+
+            <li>
+              <strong>Herramientas:</strong>
+              Visual Studio Code, GitHub Desktop y MATLAB.
+            </li>
+
+            <li>
+              <strong>Control de versiones:</strong>
+              conocimientos básicos de Git y GitHub.
+            </li>
+
+            <li>
+              <strong>Programación:</strong>
+              lenguaje C.
+            </li>
+
+            <li>
+              <strong>Transversales:</strong>
+              trabajo en equipo, creatividad, comunicación
+              y resolución de problemas.
+            </li>
+
+          </ul>
+
+        </div>
+
+        <!-- PROYECTOS -->
+
+        <div class="card">
+
+          <h3>Aportación y proyectos</h3>
+
+          <ul class="cv-lista">
+
+            <li>
+              <strong>Proofly (Práctica 2, 2026):</strong>
+              cofundador y responsable de Marketing y
+              Comunicación (CMO) en Fundamentos de
+              Ingeniería Informática.
+            </li>
+
+            <li>
+              Desarrollo de la página principal,
+              el organigrama del equipo y la sección
+              de noticias.
+            </li>
+
+            <li>
+              Gestión de recursos gráficos y elaboración
+              de la descripción general del proyecto
+              en el <code>README.md</code>.
+            </li>
+
+            <li>
+              <strong>Estudio sobre blockchain
+              (Práctica 1, Grupo B2-4, 2026):</strong>
+              investigación sobre el funcionamiento,
+              aplicaciones y limitaciones de blockchain.
+            </li>
+
+          </ul>
+
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- PIE DE PÁGINA -->
+
+  <footer>
+    <div class="footer-container">
+
+      <span>© 2026 Proofly. Proyecto académico UFV.</span>
+
+      <span>
+        <a href="legal-faq.html">FAQ y Aviso Legal</a>
+        ·
+        <a href="contacto.html">Contacto</a>
+      </span>
+
+    </div>
+  </footer>
+
+</body>
+</html>
