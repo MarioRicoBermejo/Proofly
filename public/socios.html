@@ -5,6 +5,28 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Socios y ecosistema tecnológico | Proofly</title>
   <link rel="stylesheet" href="../css/styles.css">
+  <style>
+    .partners-section .socios-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 1.5rem;
+    }
+    .partners-section .socios-grid .partner-card {
+      display: flex;
+      flex-direction: column;
+    }
+    .partners-section .socios-grid .partner-card .badge {
+      align-self: flex-start;
+    }
+    .partners-section .socios-grid .partner-card p:last-child {
+      margin-top: auto;
+    }
+    @media (max-width: 700px) {
+      .partners-section .socios-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
 </head>
 <body>
   <header class="navbar">
@@ -31,10 +53,10 @@
     </section>
 
     <section class="partners-section" aria-label="Entidades del ecosistema tecnológico">
-      <div class="grid">
+      <div class="grid socios-grid">
         <article class="partner-card card" id="ethereum">
           <div style="height: 44px; display: flex; align-items: center; margin-bottom: 14px;">
-            <img src="../images/logo-ethereum.svg" alt="Logo de Ethereum" style="max-height: 40px; max-width: 170px; width: auto; height: auto;">
+            <img src="../images/logo-ethereum.webp" alt="Logo de Ethereum" style="max-height: 40px; max-width: 170px; width: auto; height: auto;">
           </div>
           <h2>Ethereum Foundation (Ethereum)</h2>
           <p class="partner-card__category badge">Infraestructura Proof of Stake y Capa 2</p>
@@ -44,7 +66,7 @@
 
         <article class="partner-card card" id="ibm">
           <div style="height: 44px; display: flex; align-items: center; margin-bottom: 14px;">
-            <img src="../images/logo-ibm.svg" alt="Logo de IBM" style="max-height: 40px; max-width: 170px; width: auto; height: auto;">
+            <img src="../images/logo-ibm.webp" alt="Logo de IBM" style="max-height: 40px; max-width: 170px; width: auto; height: auto;">
           </div>
           <h2>IBM</h2>
           <p class="partner-card__category badge">Blockchain empresarial y redes permisionadas</p>
