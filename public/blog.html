@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Noticias y Blog | Proofly</title>
+    <link rel="stylesheet" href="../css/styles.css">
+
+    <style>
+        .blog-imagen {
+            width: 100%;
+            height: 190px;
+            object-fit: contain;
+            margin-bottom: 1rem;
+        }
+
+        .articulo {
+            margin-top: 2rem;
+            scroll-margin-top: 100px;
+        }
+
+        .articulo p {
+            margin-bottom: 1rem;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- BARRA DE NAVEGACIÓN -->
+
+    <header class="navbar">
+        <div class="nav-container">
+            <a href="../index.html" class="brand">Proofly</a>
+
+            <nav>
+                <ul class="nav-links">
+                    <li><a href="../index.html">Inicio</a></li>
+                    <li><a href="producto.html">Producto</a></li>
+                    <li><a href="sobre-nosotros.html">Startup</a></li>
+                    <li><a href="equipo.html">Equipo</a></li>
+                    <li><a href="blog.html" class="active">Noticias</a></li>
+                    <li><a href="socios.html">Socios</a></li>
+                    <li><a href="contacto.html">Contacto</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+
+        <span class="badge">Blog de Proofly</span>
+
+        <h1>Noticias y actualidad</h1>
+
+        <p class="lead">
+            Descubre las últimas novedades sobre blockchain,
+            innovación tecnológica y protección de creaciones
+            digitales.
+        </p>
+
+        <!-- TARJETAS DE NOTICIAS -->
+
+        <section class="grid">
+
+            <article class="card">
+
+                <img src="../images/diagrama-flujo.svg"
+                     alt="Funcionamiento de blockchain"
+                     class="blog-imagen">
+
+                <span class="badge">Tecnología</span>
+
+                <h3>¿Cómo funciona blockchain?</h3>
+
+                <p>
+                    Descubre cómo funciona esta tecnología y
+                    por qué permite mantener registros verificables.
+                </p>
+
+                <br>
+
+                <a href="#blockchain" class="btn">Leer más</a>
+
+            </article>
+
+            <article class="card">
+
+                <img src="../images/icono-privacidad.svg"
+                     alt="Privacidad y seguridad digital"
+                     class="blog-imagen">
+
+                <span class="badge">Ciberseguridad</span>
+
+                <h3>¿Qué es SHA-256?</h3>
+
+                <p>
+                    Conoce cómo una huella digital permite
+                    comprobar la integridad de tus archivos.
+                </p>
+
+                <br>
+
+                <a href="#sha256" class="btn">Leer más</a>
+
+            </article>
+
+            <article class="card">
+
+                <img src="../images/certificado-demo.svg"
+                     alt="Ejemplo de certificado de Proofly"
+                     class="blog-imagen">
+
+                <span class="badge">Nuestra startup</span>
+
+                <h3>El nacimiento de Proofly</h3>
+
+                <p>
+                    Descubre cómo cuatro estudiantes universitarios
+                    decidimos crear Proofly.
+                </p>
+
+                <br>
+
+                <a href="#proofly" class="btn">Leer más</a>
+
+            </article>
+
+        </section>
+
+        <!-- ARTÍCULO 1 -->
+
+        <article class="card articulo" id="blockchain">
+
+            <span class="badge">Tecnología</span>
+
+            <h2>¿Cómo funciona blockchain?</h2>
+
+            <p><strong>10 de diciembre de 2026</strong></p>
+
+            <p>
+                Blockchain, también conocida como cadena de bloques,
+                es una tecnología que permite almacenar información
+                mediante un registro distribuido entre diferentes
+                ordenadores de una red.
+            </p>
+
+            <p>
+                La información se agrupa en bloques que se encuentran
+                conectados entre sí mediante funciones criptográficas.
+                Cada bloque contiene una referencia al anterior,
+                lo que dificulta modificar la información registrada
+                sin que dicha modificación pueda ser detectada.
+            </p>
+
+            <p>
+                En Proofly utilizamos este principio para plantear
+                un sistema que permita registrar la existencia de
+                archivos digitales sin almacenar su contenido completo.
+            </p>
+
+            <p>
+                Fuente:
+                <a href="https://www.ibm.com/es-es/topics/blockchain"
+                   target="_blank" rel="noopener noreferrer">
+                    IBM - ¿Qué es blockchain?
+                </a>
+            </p>
+
+            <a href="#" class="btn btn-outline">Volver arriba</a>
+
+        </article>
+
+        <!-- ARTÍCULO 2 -->
+
+        <article class="card articulo" id="sha256">
+
+            <span class="badge">Ciberseguridad</span>
+
+            <h2>¿Qué es SHA-256 y para qué sirve?</h2>
+
+            <p><strong>18 de diciembre de 2026</strong></p>
+
+            <p>
+                SHA-256 es una función criptográfica que transforma
+                un conjunto de datos en una huella digital
+                de 256 bits, representada habitualmente mediante
+                64 caracteres hexadecimales.
+            </p>
+
+            <p>
+                Una de sus principales características es que una
+                modificación mínima en un archivo produce normalmente
+                una huella completamente diferente.
+            </p>
+
+            <p>
+                Esto permite comprobar si un documento ha sufrido
+                modificaciones comparando su huella actual con
+                la que se obtuvo en el momento de su registro.
+            </p>
+
+            <p>
+                En Proofly, esta tecnología permite identificar
+                el contenido de un archivo sin necesidad de
+                publicarlo directamente en blockchain.
+            </p>
+
+            <p>
+                Fuente:
+                <a href="https://csrc.nist.gov/pubs/fips/180-4/upd1/final"
+                   target="_blank" rel="noopener noreferrer">
+                    NIST - Secure Hash Standard
+                </a>
+            </p>
+
+            <a href="#" class="btn btn-outline">Volver arriba</a>
+
+        </article>
+
+        <!-- ARTÍCULO 3 -->
+
+        <article class="card articulo" id="proofly">
+
+            <span class="badge">Nuestra startup</span>
+
+            <h2>El nacimiento de Proofly</h2>
+
+            <p><strong>23 de diciembre de 2026</strong></p>
+
+            <p>
+                Proofly nace como un proyecto académico de cuatro
+                estudiantes del Grado en Ingeniería Informática
+                de la Universidad Francisco de Vitoria.
+            </p>
+
+            <p>
+                Durante nuestra primera práctica de Fundamentos
+                de Ingeniería Informática investigamos el
+                funcionamiento de blockchain y sus aplicaciones
+                más allá de las criptomonedas.
+            </p>
+
+            <p>
+                A partir de esta investigación nos planteamos
+                cómo podríamos utilizar esta tecnología para
+                ayudar a estudiantes, profesionales y creadores
+                de contenido a dejar constancia de sus trabajos.
+            </p>
+
+            <p>
+                Así surgió Proofly, una propuesta que combina
+                funciones hash, marcas de tiempo y blockchain
+                para ofrecer una solución sencilla y accesible.
+            </p>
+
+            <p>
+                Nuestro objetivo es acercar esta tecnología
+                a cualquier persona, independientemente de
+                sus conocimientos técnicos.
+            </p>
+
+            <a href="equipo.html" class="btn">Conoce al equipo</a>
+
+        </article>
+
+    </main>
+
+    <!-- PIE DE PÁGINA -->
+
+    <footer>
+        <div class="footer-container">
+
+            <span>© 2026 Proofly. Proyecto académico UFV.</span>
+
+            <span>
+                <a href="legal-faq.html">FAQ y Aviso Legal</a> ·
+                <a href="contacto.html">Contacto</a>
+            </span>
+
+        </div>
+    </footer>
+
+</body>
+</html>
